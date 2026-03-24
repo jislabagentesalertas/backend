@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+jisbackend/
+.jisbackend.com/
+files/
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
